@@ -98,6 +98,15 @@ lesson_1/
 ├── NOTES.md          # this file
 ├── run10.py          # timing script
 └── audio/
-    ├── cyberpunk_01.mp3 … cyberpunk_10.mp3
+    ├── cyberpunk_01.mp3
+    ├── cyberpunk_02.mp3
+    ├── cyberpunk_03.mp3
+    ├── cyberpunk_04.mp3
+    ├── cyberpunk_05.mp3
+    ├── cyberpunk_06.mp3
+    ├── cyberpunk_07.mp3
+    ├── cyberpunk_08.mp3
+    ├── cyberpunk_09.mp3
+    ├── cyberpunk_10.mp3
     └── times.json    # raw generation times (s)
 ```

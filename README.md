@@ -69,7 +69,16 @@ Raw timings: [times.json](lesson_1/audio/times.json) · Timing script: [run10.py
     ├── NOTES.md          # answers, method, cost calculation, lessons learned
     ├── run10.py          # times 10 generations on the Endpoint
     └── audio/
-        ├── cyberpunk_01.mp3 … cyberpunk_10.mp3
+        ├── cyberpunk_01.mp3
+        ├── cyberpunk_02.mp3
+        ├── cyberpunk_03.mp3
+        ├── cyberpunk_04.mp3
+        ├── cyberpunk_05.mp3
+        ├── cyberpunk_06.mp3
+        ├── cyberpunk_07.mp3
+        ├── cyberpunk_08.mp3
+        ├── cyberpunk_09.mp3
+        ├── cyberpunk_10.mp3
         └── times.json    # raw generation times (s)
 ```
 
