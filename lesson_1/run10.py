@@ -4,9 +4,8 @@ Usage:
     set EP to the Endpoint's public URL and TOKEN to its token (if auth is on), then:
     python run10.py
 
-Note: this is the template from the lesson session with the route set to
-/v1/audio/generations. Check the Endpoint's /docs for the exact payload and
-response format (raw audio vs JSON/base64) before running.
+Check the Endpoint's /docs for the exact payload and response format
+(raw audio vs JSON/base64) before running.
 """
 import os
 import statistics
